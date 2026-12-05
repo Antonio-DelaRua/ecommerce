@@ -4,7 +4,7 @@
 
 1. Clone Repository
 ```
-git clone https://github.com/themewagon/bloomtpl.git
+git clone 
 ```
 2. Install Dependencies
 ```
