@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Luffy Gear 5 chibi",
+    "price": 45,
+    "image": "/images/render-3.png",
+    "description": "Miniatura impresa en 3D de luffy gear 5 , alta calidad de detalles y a color."
+  },
+  {
+    "id": 2,
+    "name": "Zoroo Roronoa chibi",
+    "price": 25,
+    "image": "/images/zoro.png",
+    "description": "Miniatura impresa en 3D de Zoroo Roronoa , alta calidad de detalles y a color."
+  },
+  {
+    "id": 3,
+    "name": "Castillo Medieval",
+    "price": 79,
+    "image": "/images/castillo.jpg",
+    "description": "Castillo medieval impreso en alta calidad. viene sin pintar y en piezas para montar."
+  },
+  {
+    "id": 4,
+    "name": "Soporte para mando PS5",
+    "price": 60,
+    "image": "/images/gta.jpg",
+    "description": "Soporte seguro para mando de ps5 ambientado en el juego GTA VI."
+  },
+  {
+    "id": 5,
+    "name": "Soporte para mando PS5",
+    "price": 129,
+    "image": "/images/gta2.jpg",
+    "description": "Soporte seguro para mando de ps5 ambientado en el juego GTA VI."
+  },
+  {
+    "id": 6,
+    "name": "Soporte para auriculares",
+    "price": 30,
+    "image": "/images/cascos.png",
+    "description": "Soporte para auriculares inalámbricos, diseño moderno y comodidad."
+  },
+  {
+    "id": 7,
+    "name": "Organizador de cables",
+    "price": 109,
+    "image": "/images/cables.png",
+    "description": "Organizador de cables para mantener tu espacio de trabajo ordenado y libre de enredos."
+  },
+  {
+    "id": 8,
+    "name": "Adorno de Navidad para ventana",
+    "price": 10,
+    "image": "/images/navidad.png",
+    "description": "Adorno de Navidad para ventana, ideal para decorar tu hogar durante la temporada festiva."
+  },
+  {
+    "id": 9,
+    "name": "Soporte moderno para libros",
+    "price": 85,
+    "image": "/images/libro.png",
+    "description": "Soporte moderno para libros, ideal para mantener tu hobby bien organizado."
+  },
+  {
+    "id": 10,
+    "name": "Doctor strange chibi",
+    "price": 75,
+    "image": "/images/strange.png",
+    "description": "Miniatura impresa en 3D de Doctor Strange chibi, alta calidad de detalles y a color."
+  },
+  {
+    "id": 11,
+    "name": "Decoración para el hogar",
+    "price": 95,
+    "image": "/images/hogar.png",
+    "description": "Pieza moderna de decoración para el hogar, ideal para agregar un toque de estilo a cualquier espacio."
+  },
+  {
+    "id": 12,
+    "name": "Cajas de herramientas a medida",
+    "price": 120,
+    "image": "/images/herramientas.png",
+    "description": "Cajas de herramientas personalizadas para adaptarse a tus necesidades específicas."
+  }
+]
